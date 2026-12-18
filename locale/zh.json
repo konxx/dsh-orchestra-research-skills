@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Orchestra AI 研究技能库",
+    "description": "把 Orchestra Research 的 98 个 AI 研究技能（MIT）打进一个插件，而不是全部塞进技能目录：只原生注册一个入口技能 autoresearch，并提供一个 orchestra_skill 工具，按需列出 23 个类别、搜索并加载完整说明和参考资料。其余 97 个技能不进入目录，只在加载时从插件读取。实验需要你自己的 GPU 或云端算力。内置的 autoresearch 已改写为 DeepSeek Harness 的 Goal + Schedule 连续运行方式；其余技能保留上游说明。"
+  }
+}

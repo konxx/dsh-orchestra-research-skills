@@ -1,0 +1,3 @@
+- insert:
+    - id: orchestra-research-skills
+      name: '@local/orchestra-research-skills'

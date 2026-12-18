@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Open research book with a bookmark">
+  <defs>
+    <linearGradient id="orsPageLeft" x1="5" y1="10" x2="16" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5D9CE6"/>
+      <stop offset="1" stop-color="#3A74C4"/>
+    </linearGradient>
+    <linearGradient id="orsPageRight" x1="31" y1="10" x2="20" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8FC0F5"/>
+      <stop offset="1" stop-color="#5B97E2"/>
+    </linearGradient>
+    <linearGradient id="orsRibbon" x1="17" y1="21" x2="20" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F2A347"/>
+      <stop offset="1" stop-color="#D97A1F"/>
+    </linearGradient>
+  </defs>
+  <path d="M4.2 8.6 C8.4 7.3 12.8 7.6 17.1 9.8 L17.1 28.4 C12.8 26.3 8.5 26.1 4.2 27.4 Z" fill="url(#orsPageLeft)"/>
+  <path d="M31.8 8.6 C27.6 7.3 23.2 7.6 18.9 9.8 L18.9 28.4 C23.2 26.3 27.5 26.1 31.8 27.4 Z" fill="url(#orsPageRight)"/>
+  <path d="M7.2 13.1 C9.4 12.6 11.4 12.7 13.6 13.5" fill="none" stroke="#DCEBFF" stroke-width="1.25" stroke-linecap="round" opacity="0.8"/>
+  <path d="M7.2 17.3 C9.4 16.8 11.4 16.9 13.6 17.7" fill="none" stroke="#DCEBFF" stroke-width="1.25" stroke-linecap="round" opacity="0.8"/>
+  <path d="M7.2 21.5 C9.4 21 11.4 21.1 13.6 21.9" fill="none" stroke="#DCEBFF" stroke-width="1.25" stroke-linecap="round" opacity="0.8"/>
+  <path d="M22.4 13.5 C24.6 12.7 26.6 12.6 28.8 13.1" fill="none" stroke="#F2F8FF" stroke-width="1.25" stroke-linecap="round" opacity="0.9"/>
+  <path d="M22.4 17.7 C24.6 16.9 26.6 16.8 28.8 17.3" fill="none" stroke="#F2F8FF" stroke-width="1.25" stroke-linecap="round" opacity="0.9"/>
+  <path d="M17.1 9.8 C18 9.5 18.9 9.5 18.9 9.8 L18.9 21.2 L19.9 22.7 L18.9 29.8 L17.1 28.4 Z" fill="url(#orsRibbon)"/>
+  <path d="M18 9.7 C18 9.7 18.9 9.5 18.9 9.8" fill="none" stroke="#B86212" stroke-width="0.9" stroke-linecap="round" opacity="0.45"/>
+</svg>

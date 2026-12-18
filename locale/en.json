@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Orchestra AI research skills",
+    "description": "Bundles Orchestra Research's 98 AI research skills (MIT) without adding all of them to the skill catalog. Registers one native skill, autoresearch, and an orchestra_skill tool that lists 23 categories, searches skills and loads full instructions with references on demand. The other 97 skills stay out of the catalog and are read from the bundle only when loaded. Experiments run with your own GPU or cloud access. The bundled autoresearch text is adapted to DeepSeek Harness Goal and Schedule tools; the other skills keep their upstream instructions."
+  }
+}
